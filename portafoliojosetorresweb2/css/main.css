@@ -1,0 +1,155 @@
+/* Reseteo básico (CSS RESET) para unificar estilos en navegadores */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px; /* Base para el cálculo de REM */
+}
+
+body {
+    font-family: 'Roboto', sans-serif; /* Usamos una fuente genérica por ahora */
+    background-color: #f8f9fa; /* Un gris claro para el fondo */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Estilos de la Barra de Navegación */
+.navbar {
+    transition: background-color 0.3s ease;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-link.active {
+    border-bottom: 2px solid #ff5722; /* Color de acento naranja */
+}
+
+/* Estilos de la Sección de Héroe */
+.hero-section {
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../img/hero-background.jpg') no-repeat center center/cover;
+    position: relative;
+    background-attachment: fixed; /* Efecto Parallax */
+}
+
+.hero-section h1 {
+    font-size: 4rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero-section h2 {
+    font-size: 2rem;
+    font-weight: 300;
+}
+
+.profile-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border: 5px solid #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Colores personalizados */
+.btn-primary {
+    background-color: #ff5722; /* Naranja para la acción principal */
+    border-color: #ff5722;
+    transition: transform 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #e64a19;
+    border-color: #e64a19;
+    transform: translateY(-3px); /* Efecto al pasar el mouse */
+}
+
+.btn-outline-light {
+    color: #fff;
+    border-color: #fff;
+}
+
+.btn-outline-light:hover {
+    background-color: #fff;
+    color: #333;
+}
+
+/* Estilos para la sección de "Mi Historia" */
+#mi-historia {
+    color: #333;
+}
+
+/* Estilos adicionales para las tarjetas de proyectos */
+.project-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+/* Estilos para las imágenes de los proyectos */
+.card-img-top {
+    object-fit: cover;
+    height: 200px;
+}
+
+/* Colores para las etiquetas de tecnologías */
+.badge.bg-primary {
+    background-color: #ff5722 !important; /* Mantenemos el color de acento naranja */
+    color: #fff;
+    font-weight: normal;
+}
+
+/* Estilos para las barras de progreso de habilidades */
+.progress {
+    height: 1.5rem;
+    background-color: #e9ecef;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background-color: #ff5722; /* Color de acento naranja */
+    transition: width 1s ease-in-out;
+}
+
+/* Estilos para las habilidades blandas */
+.list-group-item {
+    padding: 1rem 0;
+}
+
+.list-group-item:last-child {
+    border-bottom: none;
+}
+
+/* Estilos para la lista de experiencia (simulando una línea de tiempo) */
+.experience-list {
+    border-left: 3px solid #ff5722; /* Color de acento naranja */
+    padding-left: 2rem;
+    position: relative;
+}
+
+.experience-list .list-group-item {
+    border: none;
+    position: relative;
+    padding-left: 2rem;
+}
+
+.experience-list .list-group-item::before {
+    content: '';
+    position: absolute;
+    left: -12px;
+    top: 1.5rem;
+    width: 20px;
+    height: 20px;
+    background-color: #ff5722; /* Círculos en la línea de tiempo */
+    border-radius: 50%;
+    border: 3px solid #fff;
+}
